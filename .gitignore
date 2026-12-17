@@ -1,0 +1,28 @@
+# Secrets & environment files (NEVER commit real API keys!)
+.env
+backend/.env
+*.env.local
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Local runtime storage, uploaded PDFs & generated exports
+backend/chroma_db/
+backend/exports/
+knowledge_docs/*.pdf
+
+# Node / Vite frontend dependencies & build artifacts
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

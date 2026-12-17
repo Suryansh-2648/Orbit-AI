@@ -1,0 +1,27 @@
+Academic Writing and Research Paper Structure Guide
+
+1. Core Structure of an Academic Paper
+Most empirical and analytical college papers follow the IMRaD structure (Introduction, Methods, Results, and Discussion), while humanities essays typically follow an argument-driven structure (Thesis, Evidence, Counterargument, Synthesis).
+
+- Abstract: A concise 150-250 word summary covering the research question, methodology, key findings, and main conclusion. Write the abstract last after finalizing the paper.
+- Introduction: Moves from broad context to the specific research gap, ending with a clear thesis statement or research objective.
+- Literature Review: Synthesizes prior peer-reviewed work rather than listing summaries one by one. Group sources thematically and highlight tensions or unanswered questions.
+- Methodology: Explains how data was collected and analyzed in enough detail for another researcher to replicate the study.
+- Results and Discussion: Present objective findings first, then interpret their significance, acknowledge limitations, and propose future directions.
+
+2. Effective Thesis Statements
+A strong thesis statement is specific, arguable, and sets expectations for the structure of the essay. Avoid vague claims such as "Technology has changed education." Instead, write: "Asynchronous video feedback in undergraduate writing seminars improves revision depth by encouraging self-paced reflection, though it requires structured rubrics to prevent superficial edits."
+
+3. Citation Best Practices and Avoiding Plagiarism
+- Always cite direct quotes, paraphrased ideas, statistics, and non-common-knowledge facts.
+- APA 7th Edition uses author-date in-text citations, e.g., (Smith, 2023, p. 42), and is standard in psychology, education, and social sciences.
+- MLA 9th Edition uses author-page in-text citations, e.g., (Smith 42), and is standard in literature and humanities.
+- IEEE uses numbered bracket citations, e.g., [1], and is standard in computer science and engineering.
+- Keep a running bibliography in Zotero or BibTeX while drafting to prevent lost sources.
+
+4. Paragraph Cohesion (PEEL Method)
+Every body paragraph should advance one clear idea using the PEEL pattern:
+- Point: Topic sentence linking back to the thesis.
+- Evidence: Quote, data point, or scholarly reference.
+- Explanation: Analysis showing why the evidence supports the point.
+- Link: Transition connecting to the next paragraph or overarching argument.

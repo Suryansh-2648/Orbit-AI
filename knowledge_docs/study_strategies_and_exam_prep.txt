@@ -1,0 +1,19 @@
+Evidence-Based Study Strategies and Exam Preparation Handbook
+
+1. Active Recall Over Passive Rereading
+Cognitive psychology research consistently demonstrates that retrieving information from memory strengthens neural pathways far more effectively than highlighting or rereading notes.
+- Practice Testing: Convert lecture slides into closed-book questions and answer them aloud or on paper before checking solutions.
+- Blurting Method: Read a topic summary, close the book, write down everything remembered on a blank sheet, then compare against the source to identify blind spots in red ink.
+- Feynman Technique: Explain a complex concept in plain language as if teaching a first-year student; wherever your explanation becomes vague or relies on jargon, return to the source material.
+
+2. Spaced Repetition and Interleaving
+- Spaced Repetition: Distributing review sessions over expanding intervals (e.g., Day 1, Day 3, Day 7, Day 21) counters the Ebbinghaus forgetting curve and builds long-term retention for midterms and finals.
+- Interleaving: Instead of blocking 3 hours on one problem type (AAABBBCCC), alternate across related topics (ABCABCABC). Interleaving trains discrimination—learning which formula or strategy applies to a given problem.
+
+3. Time Management and Deep Work Protocols
+- Pomodoro Technique: Work in focused 25-minute or 50-minute sprints with phone notifications disabled, followed by a 5-to-10-minute movement break away from screens.
+- Weekly Study Audit: At the start of each week, assign specific syllabus objectives to calendar blocks rather than vague labels like "Study Biology."
+- Pre-Exam Triage (72 Hours Before Finals): Prioritize high-weight topics and past exam papers under timed conditions. Reserve the final night for light review and 7-8 hours of sleep, as REM and slow-wave sleep consolidate declarative and procedural memory.
+
+4. Effective Lecture Note-Taking (Cornell Method)
+Divide each page into three zones: a narrow left cue column for keywords/questions, a wide right notes column for concise concepts during class, and a bottom summary box filled within 24 hours after lecture to synthesize key takeaways.

@@ -1,0 +1,24 @@
+Computer Science Fundamentals: Data Structures, Algorithms, and Systems
+
+1. Asymptotic Complexity and Big-O Notation
+Big-O notation characterizes the upper bound of an algorithm's time or space growth as input size n approaches infinity.
+- O(1) Constant Time: Hash table lookup (average case), array index access, stack push/pop.
+- O(log n) Logarithmic Time: Binary search on a sorted array, balanced binary search tree (AVL/Red-Black) operations.
+- O(n) Linear Time: Single-pass array traversal, linear search, breadth-first search (O(V + E) on graphs).
+- O(n log n) Linearithmic Time: Merge sort, heapsort, timsort, and average-case quicksort.
+- O(n^2) Quadratic Time: Bubble sort, insertion sort (worst case), naive nested loops comparing all pairs.
+
+2. Core Data Structures and Trade-offs
+- Arrays vs. Linked Lists: Contiguous arrays offer O(1) random access and strong CPU cache locality, whereas linked lists support O(1) insertion/deletion given a node pointer at the cost of O(n) traversal and extra pointer memory.
+- Hash Maps: Provide O(1) average lookup and insertion using a hash function and collision resolution (chaining or open addressing). Worst-case degrades to O(n) under poor hashing or adversarial inputs.
+- Heaps / Priority Queues: Binary heaps maintain the min-heap or max-heap property in an array, offering O(1) peek and O(log n) insert/extract-min. Essential for Dijkstra's shortest path algorithm and scheduling.
+- Graphs: Represented via adjacency lists (space O(V + E), ideal for sparse graphs) or adjacency matrices (space O(V^2), O(1) edge lookup).
+
+3. Operating Systems and Concurrency Basics
+- Processes vs. Threads: Processes have isolated virtual address spaces and communicate via IPC (pipes, sockets, shared memory). Threads within a process share heap memory and open file descriptors, making context switches faster but requiring synchronization.
+- Synchronization Primitives: Mutexes ensure mutual exclusion on critical sections; semaphores track resource counts; condition variables allow threads to wait for state changes without busy-waiting.
+- Deadlock Conditions (Coffman Conditions): Mutual exclusion, hold and wait, no preemption, and circular wait. Breaking any one condition prevents deadlock (e.g., imposing a global lock acquisition order breaks circular wait).
+
+4. Database Indexing and ACID Properties
+- ACID stands for Atomicity (all-or-nothing transactions), Consistency (valid state transitions preserving invariants), Isolation (concurrent transactions behave as if serialized, tuned via isolation levels), and Durability (committed data survives crashes via write-ahead logging).
+- B-Tree Indexes accelerate range queries (WHERE created_at BETWEEN ...), equality lookups, and ORDER BY clauses in relational databases like PostgreSQL.
